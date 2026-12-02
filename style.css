@@ -1,0 +1,51 @@
+.cardbox {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.mood-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+.mood-table th,
+.mood-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.mood-table thead {
+  background-color: #3b5bdb;
+  color: #ffffff;
+}
+.mood-table tbody tr:nth-child(even) {
+  background-color: #f1f3f6;
+}
+
+.mood-table tbody tr:hover {
+  background-color: #fff3bf;
+}
+
+#seasonselect {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+.gallery-wrap {
+  margin: 20px 0;
+  text-align: center;
+  padding: 10px;
+  border: #ddd;
+  border-radius: 8px;
+  background-color: white;
+}
+.gallery-wrap img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.gallery-wrap img:hover {
+  transform: scale(1.02);
+}
